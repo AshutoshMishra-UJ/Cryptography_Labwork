@@ -1,0 +1,9 @@
+> python Problem_5_Diffie_Hellman.py
+Algorithm: finite-field Diffie-Hellman
+Public prime p: 23
+Public generator g: 5
+Alice public value: 8
+Bob public value: 19
+Alice computed shared secret: 2
+Bob computed shared secret: 2
+Shared secrets match: True

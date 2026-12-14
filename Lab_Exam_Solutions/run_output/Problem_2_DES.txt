@@ -1,0 +1,6 @@
+> python Problem_2_DES.py
+Algorithm: DES-CBC (single-key EDE equivalence, cryptography)
+Key (hex): 38627974656b6579
+Input plaintext: DES lab sample
+Ciphertext (IV || encrypted blocks, hex): 3132333435363738bf0d11e498196864dba142ac8146fa4e
+Decrypted text: DES lab sample

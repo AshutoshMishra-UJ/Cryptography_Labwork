@@ -1,0 +1,7 @@
+> python Problem_3_AES.py
+Algorithm: AES-256-GCM (cryptography)
+Key (hex): 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+Nonce (hex): 000000000000000000000001
+Input plaintext: AES lab sample
+Ciphertext || tag (hex): 5493ecdc2895523e7d4f3c4980c3691e09764eba8c7e1e3c528133272e80
+Decrypted text: AES lab sample

@@ -1,0 +1,4 @@
+> python Problem_6_SHA1.py
+Algorithm: SHA-1
+Input string: Cryptography Lab
+SHA-1 hex digest: c30b5ee7aa2c84b684d928d4bc9ce027a73a8290
